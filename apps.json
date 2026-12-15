@@ -1,6 +1,6 @@
 {
   "dock_size": 4,
-  "dock": ["youtube", "appletv", "hbomax", "megogo"],
+  "dock": ["youtube", "appletv", "hbomax", "google"],
   "apps": [
     {
       "appId": "youtube",
@@ -21,14 +21,16 @@
       "icon": "icons/hbomax.png"
     },
     {
-      "appId": "megogo",
-      "name": "MEGOGO",
-      "url": "https://hisense-app.megogo.net",
-      "icon": "icons/megogo.png"
-    },
-    {
       "appId": "google",
       "name": "Google",
       "url": "https://www.google.com/",
       "icon": "icons/google.png"
+    },
+    {
+      "appId": "megogo",
+      "name": "MEGOGO",
+      "url": "https://hisense-app.megogo.net",
+      "icon": "icons/megogo.png"
     }
+  ]
+}
