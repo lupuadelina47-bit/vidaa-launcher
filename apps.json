@@ -6,25 +6,25 @@
       "appId": "youtube",
       "name": "YouTube",
       "url": "https://www.youtube.com/tv",
-      "icon": "https://www.youtube.com/s/desktop/f506bd45/img/favicon_144x144.png"
+      "icon": "icons/youtube.png"
     },
     {
       "appId": "appletv",
       "name": "Apple TV",
       "url": "https://atve.tv.apple.com/94819831-5404-4438-810e-afb648d6a826/tvw_1dc2aab0a313427dbc11818be8a18bd9/",
-      "icon": "https://tv.apple.com/assets/favicon/apple-touch-icon-180x180.png"
+      "icon": "icons/appletv.png"
     },
     {
       "appId": "hbomax",
       "name": "HBO Max",
       "url": "https://vidaa.play.max.com/",
-      "icon": ""
+      "icon": "icons/hbomax.png"
     },
     {
       "appId": "megogo",
       "name": "MEGOGO",
       "url": "https://hisense-app.megogo.net",
-      "icon": ""
+      "icon": "icons/megogo.png"
     }
   ]
 }
