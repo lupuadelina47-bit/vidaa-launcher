@@ -1,0 +1,114 @@
+{
+  "dock_size": 4,
+  "dock": ["appletv", "hbomax", "megogo", "plex"],
+  "apps": [
+    {
+      "appId": "appletv",
+      "name": "Apple TV",
+      "url": "https://atve.tv.apple.com/94819831-5404-4438-810e-afb648d6a826/tvw_1dc2aab0a313427dbc11818be8a18bd9/",
+      "icon": ""
+    },
+    {
+      "appId": "hbomax",
+      "name": "HBO Max",
+      "url": "https://vidaa.play.max.com/",
+      "icon": ""
+    },
+    {
+      "appId": "megogo",
+      "name": "MEGOGO",
+      "url": "https://hisense-app.megogo.net",
+      "icon": ""
+    },
+    {
+      "appId": "plex",
+      "name": "Plex",
+      "url": "https://app.plex.tv/tv-vidaa",
+      "icon": ""
+    },
+    {
+      "appId": "sweettv",
+      "name": "SWEET.TV",
+      "url": "https://vidaa.sweet.tv/",
+      "icon": ""
+    },
+    {
+      "appId": "lifecelltv",
+      "name": "lifecell TV",
+      "url": "https://hisense.ott.volia.com",
+      "icon": ""
+    },
+    {
+      "appId": "kyivstartv",
+      "name": "Київстар ТБ",
+      "url": "https://prod.hisense.hisense.vidmind.cc/",
+      "icon": ""
+    },
+    {
+      "appId": "rakutentv",
+      "name": "Rakuten TV",
+      "url": "https://prod-hisense-ui40-app.rakuten.tv/",
+      "icon": ""
+    },
+    {
+      "appId": "crunchyroll",
+      "name": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/tetsuo/hisense-vidaa/",
+      "icon": ""
+    },
+    {
+      "appId": "nba",
+      "name": "NBA",
+      "url": "https://cweb-ott.nba.com/",
+      "icon": ""
+    },
+    {
+      "appId": "uefatv",
+      "name": "UEFA.tv",
+      "url": "https://dice-tv.imggaming.com/vidaa/dce.uefatv/index.html#/",
+      "icon": ""
+    },
+    {
+      "appId": "spotify",
+      "name": "Spotify",
+      "url": "https://api-partner.spotify.com/tvapp?platform=vidaa",
+      "icon": ""
+    },
+    {
+      "appId": "deezer",
+      "name": "DEEZER",
+      "url": "https://tv2.deezer.com/hisense",
+      "icon": ""
+    },
+    {
+      "appId": "dazn",
+      "name": "DAZN",
+      "url": "https://tv.dazn.com/app/vidaa/",
+      "icon": ""
+    },
+    {
+      "appId": "redbulltv",
+      "name": "Red Bull TV",
+      "url": "https://vidaa-v2.redbull.tv",
+      "icon": ""
+    },
+    {
+      "appId": "mubi",
+      "name": "MUBI",
+      "url": "https://tv-production.mubi.com/vidaa/4.0.0/",
+      "icon": ""
+    },
+    {
+      "appId": "ufc",
+      "name": "UFC",
+      "url": "https://tv.onvesper.com/vidaa/dce.ufc/index.html",
+      "icon": ""
+    },
+    {
+      "appId": "france24",
+      "name": "France24",
+      "url": "https://france24.tv.dotscreen.com/hisense/index.html?languages=EN,FR,ES,AR",
+      "icon": ""
+    }
+  ]
+}
