@@ -1,6 +1,6 @@
 {
   "dock_size": 4,
-  "dock": ["youtube", "appletv", "hbomax", "google"],
+  "dock": ["youtube", "appletv", "hbomax", "kinogo"],
   "apps": [
     {
       "appId": "youtube",
@@ -21,10 +21,10 @@
       "icon": "icons/hbomax.png"
     },
     {
-      "appId": "google",
-      "name": "Google",
-      "url": "https://www.google.com/",
-      "icon": "icons/google.png"
+      "appId": "kinogo",
+      "name": "Kinogo",
+      "url": "https://kinogo.is/go/",
+      "icon": "icons/girl.jpg"
     },
     {
       "appId": "megogo",
