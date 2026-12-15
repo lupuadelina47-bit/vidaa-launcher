@@ -25,6 +25,10 @@
       "name": "MEGOGO",
       "url": "https://hisense-app.megogo.net",
       "icon": "icons/megogo.png"
+    },
+    {
+      "appId": "google",
+      "name": "Google",
+      "url": "https://www.google.com/",
+      "icon": "icons/google.png"
     }
-  ]
-}
